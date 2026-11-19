@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#050b17"><title>Six Details. One Player.</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient"></div>
+<main class="app">
+  <header class="topbar"><span class="brand">◈ SCREEN TEARDOWN · MUSIC PLAYER</span><span class="creator">@motion_ui_interface</span></header>
+  <section class="hero">
+    <div class="eyebrow" id="detailLabel">DETAIL 01 — ARTWORK</div>
+    <h1 id="heroTitle">The art sets <em>the mood.</em></h1>
+  </section>
+
+  <section class="player-wrap">
+    <div class="phone">
+      <div class="phone-top"><span>9:41</span><span>●●● ◖ ▰</span></div>
+      <div class="appbar"><span>⌄</span><b>Now Playing</b><span>•••</span></div>
+      <div class="art-frame"><img src="assets/cover-art.jpg" alt="Neon harbour at night album artwork"></div>
+      <div class="track-meta">
+        <div class="track-copy"><h2 id="trackTitle">Neon Harbour (Extended Night Mix)</h2><p>Luma Vale</p></div>
+        <button class="heart" id="heart" aria-label="Like track">♥</button>
+      </div>
+      <div class="scrub-area">
+        <input id="seek" class="seek" type="range" min="0" max="214" value="74" aria-label="Seek through track">
+        <div class="time-row"><span id="elapsed">-2:14</span><span id="remaining">-1:48</span></div>
+      </div>
+      <div class="controls">
+        <button class="control small" aria-label="Shuffle">⤨</button>
+        <button class="control" id="prevTrack" aria-label="Previous track">|◀</button>
+        <button class="play" id="play" aria-label="Pause">Ⅱ</button>
+        <button class="control" id="nextTrack" aria-label="Next track">▶|</button>
+        <button class="control small" aria-label="Repeat">↻</button>
+      </div>
+      <div class="upnext-label">UP NEXT</div>
+      <div class="next-track" id="nextCard">
+        <div class="mini-art">♫</div>
+        <div class="next-copy"><b>Glass Signals</b><span>Orion Sky</span></div>
+        <span class="more">•••</span>
+      </div>
+      <div class="home-indicator"></div>
+    </div>
+  </section>
+
+  <section class="detail-copy">
+    <div class="eyebrow">✦ WHY IT WORKS</div>
+    <h2 id="detailHeading">A plain black image makes every song look the same.</h2>
+    <p id="detailText">Pulling the cover's colour into the page creates a more immersive listening experience.</p>
+  </section>
+
+  <nav class="nav">
+    <button id="prev" class="nav-btn">← Previous</button>
+    <span id="count">01 / 06</span>
+    <button id="next" class="nav-btn primary">Next detail →</button>
+  </nav>
+
+  <section class="all-details">
+    <div class="eyebrow">THE SCREEN TEARDOWN</div>
+    <h2>Six details. <em>One player.</em></h2>
+    <div class="detail-list" id="detailList"></div>
+  </section>
+  <footer><b>@motion_ui_interface</b><span>Music player UX · HTML / CSS / JavaScript</span></footer>
+</main>
+<script src="app.js"></script>
+</body></html>
